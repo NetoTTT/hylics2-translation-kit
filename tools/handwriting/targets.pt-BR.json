@@ -1,0 +1,13 @@
+{
+  "_help": "Example: the Brazilian Portuguese translation (https://github.com/NetoTTT/hylics2-ptbr).",
+  "ControlMessages_Default": {"align": "left", "lines": [[["Controles padrão...", "white"]]]},
+  "ControlMessages_Jump": {"align": "left", "lines": [[["pular >", "white"], [" Espaço", "pink"]]]},
+  "ControlMessages_Arrows": {"align": "center", "lines": [[["Mover", "white"]], [["↓", "white"]], [["Setas", "pink"]]]},
+  "ControlMessages_Accept": {"align": "left", "lines": [[["Confirmar >", "white"], [" Enter", "pink"]]]},
+  "ControlMessages_Customize": {"align": "corner", "lines": [[["personalize", "white"]], [["os controles", "white"]], [["no menu", "white"]], [["de Opções.", "white"]]]},
+  "MouseInputNotSupported_Text": {"align": "left", "lines": [[["(Entrada de mouse não suportada!)", "pink"]]]},
+  "Instructions_AirDash": {"align": "center", "lines": [[["O dash aéreo", "white"]], [["concede", "white"]], [["invencibilidade", "white"]]]},
+  "Instructions_ChargeShot": {"align": "center", "lines": [[["Segure o botão de tapa", "white"]], [["para carregar o tiro", "white"]]]},
+  "Instructions_Difficulty": {"align": "center", "lines": [[["Opções de dificuldade", "white"]], [["no Menu.", "white"]]]},
+  "Instructions_DoubleJump": {"align": "center", "lines": [[["O pulo duplo reinicia", "white"]], [["após um breve intervalo", "white"]]]}
+}

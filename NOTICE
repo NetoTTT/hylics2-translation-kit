@@ -1,0 +1,8 @@
+The MIT license in LICENSE covers this kit's own source code and tools.
+
+Hylics 2, its text, characters, artwork and names are (c) Mason Lindroth and are NOT
+covered by that license. This repository contains no game files: the tools read them
+from your own copy of the game. You need to own Hylics 2 to use this kit.
+
+The plugin requires BepInEx (LGPL-2.1) and HarmonyX (MIT), which keep their own licenses:
+https://github.com/BepInEx/BepInEx

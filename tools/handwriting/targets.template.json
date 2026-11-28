@@ -1,0 +1,14 @@
+{
+  "_help": "Edit the text of each line. Each line is a list of [text, color] parts; colors: white, pink. '>' draws the arrow, '↓' the down arrow. align: left, center or corner. Remove an entry to keep the original image.",
+  "ControlMessages_Default": {"align": "left", "lines": [[["Default Controls...", "white"]]]},
+  "ControlMessages_Jump": {"align": "left", "lines": [[["Jump >", "white"], [" Spacebar", "pink"]]]},
+  "ControlMessages_Menu": {"align": "left", "lines": [[["Menu >", "white"], [" Q", "pink"]]]},
+  "ControlMessages_Arrows": {"align": "center", "lines": [[["Move", "white"]], [["↓", "white"]], [["Arrows", "pink"]]]},
+  "ControlMessages_Accept": {"align": "left", "lines": [[["Accept >", "white"], [" Enter", "pink"]]]},
+  "ControlMessages_Customize": {"align": "corner", "lines": [[["View &", "white"]], [["Customize", "white"]], [["Controls via", "white"]], [["the Options menu.", "white"]]]},
+  "MouseInputNotSupported_Text": {"align": "left", "lines": [[["(Mouse Input is not supported!)", "pink"]]]},
+  "Instructions_AirDash": {"align": "center", "lines": [[["Air dash", "white"]], [["grants", "white"]], [["invincibility", "white"]]]},
+  "Instructions_ChargeShot": {"align": "center", "lines": [[["Hold slap button", "white"]], [["to charge shot", "white"]]]},
+  "Instructions_Difficulty": {"align": "center", "lines": [[["Access Difficulty", "white"]], [["Settings in Menu.", "white"]]]},
+  "Instructions_DoubleJump": {"align": "center", "lines": [[["Double Jump resets", "white"]], [["after a brief delay", "white"]]]}
+}

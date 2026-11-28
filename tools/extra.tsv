@@ -1,0 +1,6 @@
+// HUD texts assembled at runtime (word + number). Fill the text after the TAB; $1, $2... are the captured parts.
+// Lines with an empty translation are ignored. FLESH and WILL are left out on purpose; add them if you want to translate them.
+r:^(\s*)POWER(\s+)(\S+)$
+r:^(\s*)SPEED(\s+)(\S+)$
+r:^(\d+) Bones$
+r:^You have(\s+)(\d+)\n\nYou have (\d+) (.+)\.$
